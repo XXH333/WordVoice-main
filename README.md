@@ -18,6 +18,9 @@
 
 > ## 📢 Updates
 >
+> **2026/12/06**
+> - 🎯 We have released **[wordvoice-5a-human](https://huggingface.co/datasets/XXH333/WordVoice-5A/tree/main/wordvoice-5a-human)**, a bilingual test set with manually calibrated word/character-level timestamps, comprising 200 English and 200 Mandarin utterances, as part of WordVoice-5A.
+>   
 > **2026/07/29**
 > - 🤗 We sincerely thank the Hugging Face team for building an interactive online demo for WordVoice. Try **WordVoice TTS** online now on [Hugging Face Spaces](https://huggingface.co/spaces/XXH333/wordvoice-tts).
 >
