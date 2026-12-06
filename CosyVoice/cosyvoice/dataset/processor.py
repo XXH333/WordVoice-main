@@ -273,7 +273,7 @@ def tokenize(data, get_tokenizer, allowed_special, mode='train'):
             sample['words'] = [tokenizer.encode(word, allowed_special=allowed_special)[0] for word in sample['words']] # [tokenizer.encode('s', allowed_special=allowed_special)[0] for word in sample['words']]
         yield sample
 
-def word_process(data, boundary_list=['b0', 'b1', 'b2', 'b3', 'b4'], tone_list = ['flat', 'rise', 'rrise', 'fall', 'ffall' 'peak', 'valley'], mode='train'):
+def word_process(data, boundary_list=['b0', 'b1', 'b2', 'b3', 'b4'], tone_list = ['flat', 'rise', 'rrise', 'fall', 'ffall', 'peak', 'valley'], mode='train'):
     for sample in data:
         assert 'start' in sample
         start_list = []
